@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    margin: 50px 0px;
+    font-size: 80px;
+    color: green;
+}
+
+.todo-container{
+    width: 700px;
+    height: 400px;
+    border: 2px solid black;
+    text-align: center;
+    margin-top: 100px;
+}
+
+input{
+    width: 500px;
+    height: 45px;
+    font-size: 30px;
+    text-align: center;
+}
+
+#addBtn{
+    font-size: 30px;
+    padding: 8px 50px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+li{
+    font-size: 50px;
+}
+
+ul{
+    list-style: none;
+}
+
+.delete-btn{
+    font-size: 30px;
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+}
+
+.delete-btn:hover{
+    background-color: green;
+}
+
